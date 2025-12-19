@@ -737,10 +737,10 @@ hexo-server@^3.0.0:
     picocolors "^1.0.0"
     serve-static "^1.14.1"
 
-hexo-theme-async@^2.2.6:
-  version "2.2.6"
-  resolved "https://registry.npmmirror.com/hexo-theme-async/-/hexo-theme-async-2.2.6.tgz"
-  integrity sha512-emdlpA2Cm9Yh4MortN4tI2Hev8j9RMhjafAmF2tHZ/PMIKhVcZavZyIByKx6gcsJjPbjDPMcxmWMoXW/nm+bDQ==
+hexo-theme-async@^2.2.7:
+  version "2.2.7"
+  resolved "https://registry.yarnpkg.com/hexo-theme-async/-/hexo-theme-async-2.2.7.tgz#17be6373e378d6435744cba6eed9f11458ecf43e"
+  integrity sha512-TnzpkH2pJdlDlAPQim0kgT565OvnRUA23+viydo+raRznnOCPn3MDDfYSq4wvQGka9XphRf04TDJ3QTHyDdBew==
 
 hexo-theme-landscape@^1.0.0:
   version "1.1.0"
